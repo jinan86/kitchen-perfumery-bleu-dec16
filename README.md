@@ -7,3 +7,5 @@
 An original woody-citrus kitchen perfumery recipe inspired by Bleu de Chanel, with exact gram weights for all seven notes, a 30.0g batch method, maceration steps, and a patch-test note. Running `main.py` writes the entry text to `/output/entry.txt`.
 
 Competition: https://make.fun/c/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d
+
+Bounty: https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d
